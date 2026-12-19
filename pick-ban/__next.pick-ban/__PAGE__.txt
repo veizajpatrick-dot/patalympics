@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"static/chunks/296-f11947283c4d6d54.js"
-3:"static/chunks/992-09fbd88a11a580b2.js"
+3:"static/chunks/992-197ff62a36d31124.js"
 4:"static/chunks/app/layout-df25b7567a5be2fd.js"
 5:I[644,["296","$2","992","$3","177","$4"],"Shell"]
 6:I[7285,[],""]
@@ -16,14 +16,14 @@
 18:"MetadataBoundary"
 19:I[7384,[],"$18"]
 1a:I[3457,[],"IconMark"]
-:HL["/_next/static/css/2f9daa115e3252e4.css","style"]
+:HL["/_next/static/css/5ad5350894079f89.css","style"]
 :HL["/_next/static/css/7310fef935bbcbc5.css","style"]
 b:X
 e:X
 e:C
 f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L11",null,{}],null,["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$b"}}]]
 c:[["children",{"s":"pick-ban","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2f9daa115e3252e4.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/7310fef935bbcbc5.css","precedence":"next"}]],["$","html",null,{"lang":"de","children":["$","body",null,{"children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","main",null,{"className":"frame py-24 text-center","children":[["$","h1",null,{"className":"page-title","children":"Seite nicht gefunden"}],["$","$L9",null,{"className":"cta","href":"/","children":"Zur Übersicht"}]]}],[]]}]}]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Pick & Ban | Patalympics"}],["$","meta","1",{"name":"description","content":"Patalympics Winter Games – Spielplan, Ergebnisse, Regeln und Abstimmungen zum Gaming-Turnier."}],["$","link","2",{"rel":"icon","href":"/assets/mark.svg"}],["$","$L1a","3",{}]]}]}],null]}],null]}],"p":"$@1b","v":null,"s":"$b"}},"u":"$@1c","b":"Pwo1crTIuCluWCY9Dnrzl"}
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/5ad5350894079f89.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/7310fef935bbcbc5.css","precedence":"next"}]],["$","html",null,{"lang":"de","children":["$","body",null,{"children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","main",null,{"className":"frame py-24 text-center","children":[["$","h1",null,{"className":"page-title","children":"Seite nicht gefunden"}],["$","$L9",null,{"className":"cta","href":"/","children":"Zur Übersicht"}]]}],[]]}]}]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Pick & Ban | Patalympics"}],["$","meta","1",{"name":"description","content":"Patalympics Winter Games – Spielplan, Ergebnisse, Regeln und Abstimmungen zum Gaming-Turnier."}],["$","link","2",{"rel":"icon","href":"/assets/mark.svg"}],["$","$L1a","3",{}]]}]}],null]}],null]}],"p":"$@1b","v":null,"s":"$b"}},"u":"$@1c","b":"aKNswVHRMTmtd5twjlP3r"}
 14:null
 b:300
 1c:true
