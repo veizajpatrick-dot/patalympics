@@ -1,6 +1,6 @@
-:HL["/_next/static/css/b9d276bc02990c43.css","style"]
-:HL["/_next/static/css/330ee9ac92826bd5.css","style"]
+:HL["/_next/static/css/579af4dcc94052fc.css","style"]
+:HL["/_next/static/css/c7021ac91d3dcc4d.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"section","t":"d","k":"gestaltung","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"admin","h":262240,"c":"$Q2"}]]
-0:{"b":"aEkV22Sj5nJRdKqm3cO9x","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"g7ZGWS9u8BQv_fKU3E5hP","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
