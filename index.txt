@@ -1,0 +1,28 @@
+1:"$Sreact.fragment"
+2:"static/chunks/296-f11947283c4d6d54.js"
+3:"static/chunks/992-09fbd88a11a580b2.js"
+4:"static/chunks/app/layout-df25b7567a5be2fd.js"
+5:I[644,["296","$2","992","$3","177","$4"],"Shell"]
+6:I[7285,[],""]
+7:I[9233,[],""]
+8:"static/chunks/app/not-found-75feb27dd9ee3edd.js"
+9:I[2296,["296","$2","345","$8"],""]
+b:"static/chunks/823-026ec8e103281827.js"
+c:"static/chunks/302-17cbc197f5ea9106.js"
+d:"static/chunks/app/page-bbf9392653ea464d.js"
+e:I[3302,["296","$2","992","$3","823","$b","302","$c","974","$d"],"Home"]
+f:I[7384,[],"OutletBoundary"]
+10:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[7384,[],"$12"]
+15:"MetadataBoundary"
+16:I[7384,[],"$15"]
+18:I[215,[],"default",1]
+:HL["/_next/static/css/2f9daa115e3252e4.css","style"]
+:HL["/_next/static/css/7310fef935bbcbc5.css","style"]
+a:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$Le",null,{}],null,["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":false,"v":null}}]]
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2f9daa115e3252e4.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/7310fef935bbcbc5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"de","children":["$","body",null,{"children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"frame py-24 text-center","children":[["$","h1",null,{"className":"page-title","children":"Seite nicht gefunden"}],["$","$L9",null,{"className":"cta","href":"/","children":"Zur Übersicht"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":"$L14"}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":"$L17"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$18",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"Pwo1crTIuCluWCY9Dnrzl"}
+14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+19:I[3457,[],"IconMark"]
+11:null
+17:[["$","title","0",{"children":"Übersicht"}],["$","meta","1",{"name":"description","content":"Patalympics Winter Games – Spielplan, Ergebnisse, Regeln und Abstimmungen zum Gaming-Turnier."}],["$","link","2",{"rel":"icon","href":"/assets/mark.svg"}],["$","$L19","3",{}]]

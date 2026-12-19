@@ -1,0 +1,10 @@
+<!doctype html><html lang="de"><meta charset="utf-8"><title>Patalympics</title>
+  <a href="/admin/">Weiter zu Patalympics</a>
+  <script>
+    const url = new URL("/admin/", location.origin);
+    const section = new URLSearchParams(location.search).get("bereich");
+    if (url.pathname==="/admin/" && section && /^[a-z-]+$/.test(section)) url.pathname+=section+"/";
+    url.search=location.search;
+    url.hash=location.hash;
+    location.replace(url.href);
+  </script></html>
