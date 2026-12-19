@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
 2:"static/chunks/296-f11947283c4d6d54.js"
 3:"static/chunks/992-73109abf20a63ae2.js"
-4:"static/chunks/app/layout-c19ddb490f9c2cb6.js"
+4:"static/chunks/app/layout-27751da400f48f13.js"
 5:I[644,["296","$2","992","$3","177","$4"],"Shell"]
 6:I[7285,[],""]
 7:I[9233,[],""]
@@ -17,13 +17,13 @@ f:"static/chunks/app/info/spiele/page-efdd8f06ad240136.js"
 19:"MetadataBoundary"
 1a:I[7384,[],"$19"]
 1c:I[215,[],"default",1]
-:HL["/_next/static/css/b9d276bc02990c43.css","style"]
-:HL["/_next/static/css/330ee9ac92826bd5.css","style"]
+:HL["/_next/static/css/579af4dcc94052fc.css","style"]
+:HL["/_next/static/css/c7021ac91d3dcc4d.css","style"]
 b:X
 d:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$Le",null,{"Component":"$10","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@11","$@12"]}}],null,["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":false,"v":null}}]]
 c:[["children",{"s":"spiele","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qd"}]]
 a:[["children",{"s":"info","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qc"}]]
-0:{"P":null,"c":["","info","spiele",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/b9d276bc02990c43.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/330ee9ac92826bd5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"de","children":["$","body",null,{"children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"frame py-24 text-center","children":[["$","h1",null,{"className":"page-title","children":"Seite nicht gefunden"}],["$","$L9",null,{"className":"cta","href":"/","children":"Zur Übersicht"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":"$L18"}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":"$L1b"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1c",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"aEkV22Sj5nJRdKqm3cO9x"}
+0:{"P":null,"c":["","info","spiele",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/579af4dcc94052fc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/c7021ac91d3dcc4d.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"de","children":["$","body",null,{"children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"frame py-24 text-center","children":[["$","h1",null,{"className":"page-title","children":"Seite nicht gefunden"}],["$","$L9",null,{"className":"cta","href":"/","children":"Zur Übersicht"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":"$L18"}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":"$L1b"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1c",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"g7ZGWS9u8BQv_fKU3E5hP"}
 b:C
 11:{}
 12:"$d:0:1:d:r:props:children:0:props:serverProvidedParams:params"
