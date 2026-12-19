@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
 2:"static/chunks/296-f11947283c4d6d54.js"
-3:"static/chunks/992-197ff62a36d31124.js"
-4:"static/chunks/app/layout-df25b7567a5be2fd.js"
+3:"static/chunks/992-73109abf20a63ae2.js"
+4:"static/chunks/app/layout-c19ddb490f9c2cb6.js"
 5:I[644,["296","$2","992","$3","177","$4"],"Shell"]
 6:I[7285,[],""]
 7:I[9233,[],""]
@@ -17,15 +17,15 @@
 1d:"MetadataBoundary"
 1e:I[7384,[],"$1d"]
 1f:I[3457,[],"IconMark"]
-:HL["/_next/static/css/5ad5350894079f89.css","style"]
-:HL["/_next/static/css/7310fef935bbcbc5.css","style"]
+:HL["/_next/static/css/b9d276bc02990c43.css","style"]
+:HL["/_next/static/css/330ee9ac92826bd5.css","style"]
 b:X
 e:X
 e:C
 11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"Component":"$14","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@15","$@16"]}}],null,["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$b"}}]]
 f:[["children",{"s":"spiele","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@10","v":"$e","s":"$b"},"c":"$Q11"}]]
 c:[["children",{"s":"info","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/5ad5350894079f89.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/7310fef935bbcbc5.css","precedence":"next"}]],["$","html",null,{"lang":"de","children":["$","body",null,{"children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","main",null,{"className":"frame py-24 text-center","children":[["$","h1",null,{"className":"page-title","children":"Seite nicht gefunden"}],["$","$L9",null,{"className":"cta","href":"/","children":"Zur Übersicht"}]]}],[]]}]}]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Patalympics"}],["$","meta","1",{"name":"description","content":"Patalympics Winter Games – Spielplan, Ergebnisse, Regeln und Abstimmungen zum Gaming-Turnier."}],["$","link","2",{"rel":"icon","href":"/assets/mark.svg"}],["$","$L1f","3",{}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$b"}},"u":"$@21","b":"aKNswVHRMTmtd5twjlP3r"}
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/b9d276bc02990c43.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/330ee9ac92826bd5.css","precedence":"next"}]],["$","html",null,{"lang":"de","children":["$","body",null,{"children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","main",null,{"className":"frame py-24 text-center","children":[["$","h1",null,{"className":"page-title","children":"Seite nicht gefunden"}],["$","$L9",null,{"className":"cta","href":"/","children":"Zur Übersicht"}]]}],[]]}]}]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Patalympics"}],["$","meta","1",{"name":"description","content":"Patalympics Winter Games – Spielplan, Ergebnisse, Regeln und Abstimmungen zum Gaming-Turnier."}],["$","link","2",{"rel":"icon","href":"/assets/mark.svg"}],["$","$L1f","3",{}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$b"}},"u":"$@21","b":"aEkV22Sj5nJRdKqm3cO9x"}
 15:{}
 16:"$11:0:1:d:r:props:children:0:props:serverProvidedParams:params"
 19:null
